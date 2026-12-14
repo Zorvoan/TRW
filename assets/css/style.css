@@ -1003,7 +1003,7 @@ html:not(.js) .race__track path{stroke-dashoffset:0}
 .power__sticky{position:sticky;top:0;height:100vh;height:100svh;min-height:520px;overflow:hidden;overflow:clip;display:grid;place-items:center}
 .power__bg,.power__shade{position:absolute;inset:0}
 .power__bg img{width:100%;height:100%;object-fit:cover;object-position:50% 58%;will-change:transform}
-.power__shade{background:var(--bg);opacity:.5}
+.power__shade{background:var(--bg);opacity:.56}
 .power__shade::after{content:"";position:absolute;inset:0;background:radial-gradient(120% 90% at 50% 50%,transparent 40%,rgb(var(--carbon-rgb) / .55))}
 /* fade into the hero below */
 .power__sticky::after{content:"";position:absolute;left:0;right:0;bottom:0;height:22%;background:linear-gradient(0deg,var(--bg),transparent);pointer-events:none}
@@ -1045,10 +1045,10 @@ html:not(.js) .race__track path{stroke-dashoffset:0}
 .js .motto--ghost{opacity:0;transition:opacity 1.2s var(--ease) .35s}
 .is-ready .motto--ghost{opacity:1}
 .js .power__cue{opacity:0}
-.is-ready .power__shade{opacity:.5;transition:opacity 1.6s var(--ease) .05s}
+.is-ready .power__shade{opacity:.56;transition:opacity 1.6s var(--ease) .05s}
 .is-ready .power__bg{transform:none;transition:transform 2.4s var(--ease)}
 .is-ready .power__cue{opacity:1;transition:opacity .8s var(--ease) .9s}
-.power.is-static .power__shade{opacity:.5}
+.power.is-static .power__shade{opacity:.56}
 .power.is-static .power__bg{transform:none}
 .power.is-static{height:auto}
 .power.is-static .power__sticky{position:relative}
